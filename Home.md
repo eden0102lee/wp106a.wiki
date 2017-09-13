@@ -11,4 +11,4 @@
 
 1. https://github.com/cccnqu/wp106a/wiki
 2. https://github.com/cccnqu/wp106a
-3. https://github.com/ccckmit/wp106a/wiki
+3. {老師的WIKI}(https://github.com/ccckmit/wp106a/wiki)
