@@ -1,9 +1,12 @@
 *translate
-> var e = english.value.split(/\s+/)
+> var e = english.value.split(/\s+/) 
+
 *(/[0-9]+/) --> 123 99 36 56 
 *(/[0-9]+[.][0-9]+) --> 3.14 0.87 0.556 
 *(/[0-9]+[.]+[0-9]+) -->3..14 3.......14 
+
 *ex1
+
 >var httpregex = /http\/\/[a-zA-Z0-9./+]/ 
 或是 var httpregex = /http\/\/[a-zA-Z0-9./*]/  
 \ 跳開字元 以免/ 跟程式的/ 衝突
